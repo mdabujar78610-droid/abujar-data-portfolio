@@ -40,7 +40,7 @@ Sample-data retail analytics case study using Sample Superstore. Includes Excel,
 **AI Data Science** — IIT Roorkee iHUB collaboration (course completed).
 
 ## Career Objective
-To begin my career as a Junior Data Analyst and use data, AI, and automation to solve practical business problems.
+To begin my career as a Data Analyst and use data, AI, and automation to solve practical business problems.
 
 ## Data Disclosure
 Portfolio projects use sample or learning data unless explicitly stated otherwise. GROW uses the Sample Superstore dataset; its findings are not verified company performance figures.
